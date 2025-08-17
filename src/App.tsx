@@ -25,7 +25,7 @@ export default function App() {
     formData.append("image", file);
 
     try {
-      const res = await fetch("http://127.0.0.1:5000/upload", {
+      const res = await fetch("https://image-color-extractor-flask.onrender.com/upload", {
         method: "POST",
         body: formData,
       });
